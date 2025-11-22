@@ -35,7 +35,7 @@ export const GameBoard: React.FC<GameBoardProps> = ({
                             {/* Show back of cards for opponents */}
                             <div className="flex -space-x-12">
                                 <AnimatePresence>
-                                    {player.hand.map((card, i) => (
+                                    {player.hand.map((card) => (
                                         <Card key={card.id} card={card} isHidden className="scale-75" />
                                     ))}
                                 </AnimatePresence>
